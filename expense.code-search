@@ -1,0 +1,135 @@
+# Query: lovable
+# Flags: CaseSensitive WordMatch RegExp
+# ContextLines: 1
+
+33 results - 5 files
+
+Ex:
+  1: # Query: 
+  2  # ContextLines: 1
+
+index.html:
+  15      <meta property="og:type" content="website" />
+  16:     <meta property="og:image" content="https://.dev/opengraph-image-p98pqg.png" />
+  17  
+
+  19      <meta name="twitter:site" content=" " />
+  20:     <meta name="twitter:image" content="https://.dev/opengraph-image-p98pqg.png" />
+  21      <meta property="og:title" content="budget_tracker">
+
+package-lock.json:
+    74          "globals": "^15.15.0",
+    75:         "-tagger": "^1.1.10",
+    76          "postcss": "^8.5.6",
+
+  4810      },
+  4811:     "node_modules/tagger": {
+  4812        "version": "1.1.10",
+  4813:       "resolved": "https://registry.npmjs.org/-tagger/-/-tagger-1.1.10.tgz",
+  4814        "integrity": "sha512-LbYaxi6vgrqg7Sq93/cRbIM78EP+X+GUU7spx804yqB2bxfiOej8UvcZHeE4WqMjAFI2dHGhXpy8r6SnvmrzGg==",
+
+  4828      },
+  4829:     "node_modules/tagger/node_modules/@esbuild/aix-ppc64": {
+  4830        "version": "0.25.0",
+
+  4845      },
+  4846:     "node_modules/tagger/node_modules/@esbuild/android-arm": {
+  4847        "version": "0.25.0",
+
+  4862      },
+  4863:     "node_modules/tagger/node_modules/@esbuild/android-arm64": {
+  4864        "version": "0.25.0",
+
+  4879      },
+  4880:     "node_modules/tagger/node_modules/@esbuild/android-x64": {
+  4881        "version": "0.25.0",
+
+  4896      },
+  4897:     "node_modules/tagger/node_modules/@esbuild/darwin-arm64": {
+  4898        "version": "0.25.0",
+
+  4913      },
+  4914:     "node_modules/tagger/node_modules/@esbuild/darwin-x64": {
+  4915        "version": "0.25.0",
+
+  4930      },
+  4931:     "node_modules/tagger/node_modules/@esbuild/freebsd-arm64": {
+  4932        "version": "0.25.0",
+
+  4947      },
+  4948:     "node_modules/tagger/node_modules/@esbuild/freebsd-x64": {
+  4949        "version": "0.25.0",
+
+  4964      },
+  4965:     "node_modules/tagger/node_modules/@esbuild/linux-arm": {
+  4966        "version": "0.25.0",
+
+  4981      },
+  4982:     "node_modules/tagger/node_modules/@esbuild/linux-arm64": {
+  4983        "version": "0.25.0",
+
+  4998      },
+  4999:     "node_modules/tagger/node_modules/@esbuild/linux-ia32": {
+  5000        "version": "0.25.0",
+
+  5015      },
+  5016:     "node_modules/tagger/node_modules/@esbuild/linux-loong64": {
+  5017        "version": "0.25.0",
+
+  5032      },
+  5033:     "node_modules/tagger/node_modules/@esbuild/linux-mips64el": {
+  5034        "version": "0.25.0",
+
+  5049      },
+  5050:     "node_modules/tagger/node_modules/@esbuild/linux-ppc64": {
+  5051        "version": "0.25.0",
+
+  5066      },
+  5067:     "node_modules/tagger/node_modules/@esbuild/linux-riscv64": {
+  5068        "version": "0.25.0",
+
+  5083      },
+  5084:     "node_modules/tagger/node_modules/@esbuild/linux-s390x": {
+  5085        "version": "0.25.0",
+
+  5100      }
+  5101:     "node_modules/tagger/node_modules/@esbuild/linux-x64": {
+  5102        "version": "0.25.0",
+
+  5117      },
+  5118:     "node_modules/tagger/node_modules/@esbuild/netbsd-x64": {
+  5119        "version": "0.25.0",
+
+  5134      },
+  5135:     "node_modules/tagger/node_modules/@esbuild/openbsd-x64": {
+  5136        "version": "0.25.0",
+
+  5151      },
+  5152:     "node_modules/tagger/node_modules/@esbuild/sunos-x64": {
+  5153        "version": "0.25.0",
+
+  5168      },
+  5169:     "node_modules/tagger/node_modules/@esbuild/win32-arm64": {
+  5170        "version": "0.25.0",
+
+  5185      },
+  5186:     "node_modules/tagger/node_modules/@esbuild/win32-ia32": {
+  5187        "version": "0.25.0",
+
+  5202      },
+  5203:     "node_modules/tagger/node_modules/@esbuild/win32-x64": {
+  5204        "version": "0.25.0",
+
+  5219      },
+  5220:     "node_modules/tagger/node_modules/esbuild": {
+  5221        "version": "0.25.0",
+
+package.json:
+  77      "globals": "^15.15.0",
+  78:     "-tagger": "^1.1.10",
+  79      "postcss": "^8.5.6",
+
+vite.config.ts:
+  3  import path from "path";
+  4: import { componentTagger } from "tagger";
+  5  
